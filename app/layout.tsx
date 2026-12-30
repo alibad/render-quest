@@ -1,3 +1,4 @@
+import NativeWalkthrough from "./NativeWalkthrough";
 import type { Metadata, Viewport } from 'next';
 import { Inter, JetBrains_Mono } from 'next/font/google';
 
@@ -136,6 +137,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <ThemeProvider>{children}</ThemeProvider>
+        <NativeWalkthrough />
       </body>
     </html>
   );
